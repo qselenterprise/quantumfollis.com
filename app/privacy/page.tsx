@@ -108,7 +108,8 @@ export default function PrivacyPage() {
         <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> and ask us to
         delete server-side vault, contact, and pairing-cache records. Public
         chain history cannot be deleted. Local data is removed with Delete
-        Vault or by uninstalling the app.
+        Vault or by uninstalling the app. The steps are on{" "}
+        <a href="/delete-data">Delete Your Data</a>.
       </p>
 
       <h2>9. Children</h2>
