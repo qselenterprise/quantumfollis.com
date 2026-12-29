@@ -41,6 +41,9 @@ export default function DeleteDataPage() {
         <li>The vault record: vault id, public keys and roles of its wallets.</li>
         <li>The recovery contact: your verified email and push token.</li>
         <li>Our cached copy of your pairing with the authenticator.</li>
+        <li>Your tax report records.</li>
+        <li>Your Orbit records: plan, settings and trades.</li>
+        <li>Family Trader invites, with the names you entered.</li>
       </ul>
 
       <h2>What stays</h2>
@@ -51,7 +54,8 @@ export default function DeleteDataPage() {
         </li>
         <li>
           Records we need to prevent fraud, finish a fee, or meet the law, for
-          as long as that need lasts.
+          as long as that need lasts. This includes our own accounting records
+          of the fees you paid.
         </li>
       </ul>
 

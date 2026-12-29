@@ -5,3 +5,4 @@ export const COMPANY = 'QSEL Enterprise LLC';
 export const COMPANY_DETAIL =
   'an Arizona limited liability company (ACC #25121622)';
 export const LEGAL_UPDATED = 'October 7, 2026';
+export const PRIVACY_UPDATED = 'December 28, 2026';

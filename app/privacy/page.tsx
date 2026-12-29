@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import DocPage from "@/components/DocPage";
-import { COMPANY, COMPANY_DETAIL, LEGAL_UPDATED, SUPPORT_EMAIL } from "@/lib/site";
+import { COMPANY, COMPANY_DETAIL, PRIVACY_UPDATED, SUPPORT_EMAIL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — Quantum Follis",
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <DocPage title="Privacy Policy">
-      <p><strong>Last updated:</strong> {LEGAL_UPDATED}</p>
+      <p><strong>Last updated:</strong> {PRIVACY_UPDATED}</p>
       <p>
         This policy is issued by <strong>{COMPANY}</strong>, {COMPANY_DETAIL}.
         Quantum Follis and QSEL Authenticator are products of that company.
@@ -62,6 +62,9 @@ export default function PrivacyPage() {
         <li><strong>Recovery factor.</strong> A wrapped secret, a recovery id, and the salt and parameters needed to unwrap it on a device that knows the passphrase. We never see the passphrase.</li>
         <li><strong>Guardian handoff.</strong> An encrypted claim blob so another authenticator can import a guardian shard. The decryption key travels in the link or QR, not to us in usable form.</li>
         <li><strong>Fees.</strong> Records of reserve charges (sessions, sends, later LinkingNFT mints, and similar) so an operation is not billed twice.</li>
+        <li><strong>Transaction and tax records.</strong> When you send, swap or pay a fee through the app, we store a record of it for your history and tax report: the time, the network, the type and the transaction id. Amounts, addresses and prices are encrypted on our servers with a key we hold. If you load older history, add your own cost figures or add other wallet addresses, we store those too.</li>
+        <li><strong>Sessions and approvals.</strong> When a session was created or ended, and which requests were sent to your Authenticator and whether they were approved.</li>
+        <li><strong>Orbit.</strong> If you use Orbit, your plan, the settings and price grid of each Orbit, its trades and its fees.</li>
         <li><strong>Logs.</strong> Standard server logs (time, route, error) for operations and abuse prevention. We do not build a marketing profile from them.</li>
       </ul>
 
@@ -96,7 +99,7 @@ export default function PrivacyPage() {
       <h2>7. Family Trader</h2>
       <p>
         If you turn on Family Trader Mode and invite someone, we store the
-        invite and the dependent’s link to your vault so they can use the
+        invite, the name you give that person, and the dependent’s link to your vault so they can use the
         wallets you assigned. They do not receive your vault keys.
       </p>
 
@@ -106,8 +109,9 @@ export default function PrivacyPage() {
         for a vault stay while the vault is in use and as needed to prevent
         fraud, finish a fee, or meet law. You may email{" "}
         <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> and ask us to
-        delete server-side vault, contact, and pairing-cache records. Public
-        chain history cannot be deleted. Local data is removed with Delete
+        delete server-side vault, contact, pairing-cache, tax report, Orbit and
+        invite records. Our own accounting records of the fees you paid stay for
+        as long as the law requires. Public chain history cannot be deleted. Local data is removed with Delete
         Vault or by uninstalling the app. The steps are on{" "}
         <a href="/delete-data">Delete Your Data</a>.
       </p>
