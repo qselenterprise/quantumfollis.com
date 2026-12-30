@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import TestingRibbon from "./TestingRibbon";
 
 type NavLink = { label: string; href: string; arrow?: boolean };
 
@@ -44,9 +45,11 @@ export default function SiteNav({ variant }: { variant: "home" | "doc" }) {
   }, [open]);
 
   return (
+    <>
+    {variant === "home" && <TestingRibbon />}
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 bg-qf border-b ${
-        variant === "home" ? "border-qsel-bright" : "border-qsel"
+      className={`fixed left-0 right-0 z-50 bg-qf border-b ${
+        variant === "home" ? "top-12 border-qsel-bright" : "top-0 border-qsel"
       }`}
     >
       <div className="container mx-auto px-4 md:px-6 py-3 md:py-4 flex items-center justify-between gap-3">
@@ -109,6 +112,7 @@ export default function SiteNav({ variant }: { variant: "home" | "doc" }) {
         </div>
       )}
     </nav>
+    </>
   );
 }
 

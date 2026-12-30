@@ -31,7 +31,7 @@ export default function TestPage() {
     <main className="min-h-screen bg-qf">
       <SiteNav variant="home" />
 
-      <section className="pt-28 md:pt-36 pb-16 px-4 md:px-6">
+      <section className="pt-40 md:pt-48 pb-16 px-4 md:px-6">
         <div className="container mx-auto max-w-2xl text-center">
           <div className="inline-block px-4 py-1.5 rounded-full border border-qsel text-qsel-highlight text-xs font-medium mb-6 tracking-wide">
             ANDROID CLOSED TEST

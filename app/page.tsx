@@ -25,7 +25,7 @@ const FEATURES = [
   },
   {
     title: "Mobile",
-    desc: "Available on iOS and Android. One vault, all your devices.",
+    desc: "Made for Android phones. Now in testing through Google Play.",
   },
 ];
 
@@ -43,15 +43,9 @@ export default function Home() {
       <SiteNav variant="home" />
 
       {/* Hero */}
-      <section className="pt-24 md:pt-36 pb-16 md:pb-20 px-4 md:px-6">
+      <section className="pt-36 md:pt-48 pb-16 md:pb-20 px-4 md:px-6">
         
         <div className="container mx-auto max-w-5xl text-center">
-          <Link
-              href="/test"
-              className="btn-primary inline-block mt-6 px-8 py-3 text-sm md:text-base"
-            >
-              Join the Android test
-          </Link>
             <div className="flex items-center justify-center">
               <Image src="/qf-logo-wordmark.png" alt="Quantum Follis" width={600} height={200} className="quantum-follis-icon-transparent-img" priority />
             </div>
@@ -199,8 +193,9 @@ export default function Home() {
             Ready for Quantum Follis?
           </h2>
           <p className="text-slate-400 mb-8 max-w-lg mx-auto">
-            The wallet is coming soon. In the meantime, explore the QSEL ecosystem —
-            QselBase, QSEL Network, and the QSEL Authenticator.
+            The wallet is in testing on Android through Google Play.{" "}
+            <Link href="/test" className="text-qsel-highlight hover:text-white">Request access</Link>
+            {" "}with the Google account on your phone.
           </p>
           {/*<div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
