@@ -1,6 +1,22 @@
 import Link from "next/link";
 import Image from "next/image";
 import SiteNav from "@/components/SiteNav";
+import { COMPANY, WWW_ORIGIN } from "@/lib/site";
+
+const STRUCTURED_DATA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", name: "Quantum Follis", url: `${WWW_ORIGIN}/` },
+    {
+      "@type": "SoftwareApplication",
+      name: "Quantum Follis",
+      url: `${WWW_ORIGIN}/`,
+      operatingSystem: "Android",
+      applicationCategory: "FinanceApplication",
+      publisher: { "@type": "Organization", name: COMPANY, url: "https://www.qselenterprise.com/" },
+    },
+  ],
+};
 
 const FEATURES = [
   {
@@ -39,6 +55,7 @@ const HOW_IT_WORKS = [
 export default function Home() {
   return (
     <main className="min-h-screen bg-qf">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }} />
       {/* Navigation */}
       <SiteNav variant="home" />
 
@@ -46,9 +63,10 @@ export default function Home() {
       <section className="pt-36 md:pt-48 pb-16 md:pb-20 px-4 md:px-6">
         
         <div className="container mx-auto max-w-5xl text-center">
-            <div className="flex items-center justify-center">
+            <h1 className="flex items-center justify-center">
               <Image src="/qf-logo-wordmark.png" alt="Quantum Follis" width={600} height={200} className="quantum-follis-icon-transparent-img" priority />
-            </div>
+              <span className="sr-only">Solana wallet for Android</span>
+            </h1>
           <p className="px-4 py-1.5 text-qsel-highlight text-md font-light tracking-wide">
             NEXT-GEN DIGITAL WALLET — SOLANA FIRST
           </p>

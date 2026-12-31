@@ -1,24 +1,23 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { WWW_ORIGIN } from "@/lib/site";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(WWW_ORIGIN),
+  // "./" is the page's own address, so every page names itself.
+  alternates: { canonical: "./" },
   title: "Quantum Follis — Next-Gen Digital Wallet",
   description:
     "The most advanced Solana wallet — guardian recovery, multi-sig security, built-in dApp browser, and quantum-secured vault architecture.",
   icons: { icon: "/qf-logo.png" },
+  // Title and description of a shared link come from the page itself.
   openGraph: {
-    title: "Quantum Follis — Next-Gen Digital Wallet",
-    description:
-      "Guardian NFT recovery, multi-sig vault, built-in dApp browser, quantum-secured keypairs, and session NFT security on Solana.",
     type: "website",
-    url: "https://quantumfollis.com",
+    url: "./",
+    siteName: "Quantum Follis",
+    images: [{ url: "/landing-phone.jpg", width: 1280, height: 720, alt: "Quantum Follis on a phone" }],
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Quantum Follis",
-    description: "Next-gen digital wallet with guardian recovery and quantum security.",
-    creator: "@qselenterprise",
-  },
+  twitter: { card: "summary_large_image", creator: "@qselenterprise" },
 };
 
 export default function RootLayout({
