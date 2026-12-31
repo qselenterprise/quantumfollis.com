@@ -142,8 +142,8 @@ export default function Home() {
             Built for Security &amp; Control
           </h2>
           <p className="text-center text-slate-400 mb-12 max-w-2xl mx-auto">
-            Features no other wallet offers. Guardian recovery, quantum cryptography, and
-            session-based auth — all on Solana.
+            Guardian recovery, quantum cryptography, and session-based sign-in, together in one
+            Solana wallet.
           </p>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
