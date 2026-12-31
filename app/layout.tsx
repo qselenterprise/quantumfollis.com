@@ -6,9 +6,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(WWW_ORIGIN),
   // "./" is the page's own address, so every page names itself.
   alternates: { canonical: "./" },
-  title: "Quantum Follis — Next-Gen Digital Wallet",
+  title: "Quantum Follis — Solana Wallet with Guardian Recovery",
   description:
-    "The most advanced Solana wallet — guardian recovery, multi-sig security, built-in dApp browser, and quantum-secured vault architecture.",
+    "A Solana wallet for Android. Your keys stay on your phone, every send is approved in QSEL Authenticator, and guardians can help you recover your vault.",
   icons: { icon: "/qf-logo.png" },
   // Title and description of a shared link come from the page itself.
   openGraph: {

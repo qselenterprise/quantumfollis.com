@@ -83,7 +83,7 @@ export default function Home() {
           </div>
 
           <p className="text-white text-xl md:text-2xl font-light leading-snug mb-6">
-            The Most Advanced Solana Wallet Ever Built
+            A Solana Wallet You Can Recover
           </p>
 
           <p className="text-lg md:text-xl text-slate-400 max-w-3xl mx-auto mb-10 leading-relaxed">
